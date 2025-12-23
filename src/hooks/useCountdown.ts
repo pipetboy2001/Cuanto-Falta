@@ -56,7 +56,7 @@ export function useThemeDetection(selectedDate: Date) {
     }
     // Año nuevo (1 Ene)
     else if (month === 0 && day === 1) {
-      return { theme: "default", isCustom: false };
+      return { theme: "new year", isCustom: false };
     }
     // Cualquier otra fecha
     else {

@@ -2,8 +2,8 @@ import type { Theme, ThemeId, Preset } from '@/types/theme';
 import { ClockIcon, PartyPopperIcon, SparklesIcon } from 'lucide-react';
 
 export const THEMES: Record<ThemeId, Theme> = {
-  default: {
-    id: "default",
+  "new year": {
+    id: "new year",
     label: "Año Nuevo",
     bgImage: "https://tse2.mm.bing.net/th/id/OIP.lJVChsRRPRSSJEPsBFfgNAHaEo?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
     text: "text-white",
@@ -11,6 +11,17 @@ export const THEMES: Record<ThemeId, Theme> = {
     cardBorder: "border-white/30",
     accent: "bg-white text-black",
     title: "🎉 Año Nuevo 🎊",
+    icon: ClockIcon
+  },
+  default: {
+    id: "default",
+    label: "Cuenta regresiva",
+    bgImage: "https://tse3.mm.bing.net/th/id/OIP.W4WymgUvI_nf0tXzqSrcFQHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    text: "text-white",
+    cardBg: "bg-gray-800/70 backdrop-blur-sm",
+    cardBorder: "border-white/30",
+    accent: "bg-white text-black",
+    title: "¿Cuánto falta?",
     icon: ClockIcon
   },
   christmas: {
@@ -27,7 +38,7 @@ export const THEMES: Record<ThemeId, Theme> = {
   halloween: {
     id: "halloween",
     label: "Halloween",
-    bgImage: "https://tse3.mm.bing.net/th/id/OIP.W4WymgUvI_nf0tXzqSrcFQHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    bgImage: "https://tse2.mm.bing.net/th/id/OIP.XqyvepiZsnhzE-UcSGQF-wHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
     text: "text-orange-50",
     cardBg: "bg-black/70 backdrop-blur-sm",
     cardBorder: "border-orange-500",
@@ -65,7 +76,7 @@ export const getPresets = (): Preset[] => {
   
   return [
     { label: "Navidad", date: getNextOccurrence(12, 25), theme: "christmas" },
-    { label: "Año Nuevo", date: getNextOccurrence(1, 1), theme: "default" },
+    { label: "Año Nuevo", date: getNextOccurrence(1, 1), theme: "new year" },
     { label: "Fiestas Patrias", date: getNextOccurrence(9, 18), theme: "chile" },
     { label: "Halloween", date: getNextOccurrence(10, 31), theme: "halloween" },
   ];

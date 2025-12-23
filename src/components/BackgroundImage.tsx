@@ -18,7 +18,6 @@ export function BackgroundImage({ theme, themeId }: BackgroundImageProps) {
         alt={theme.title}
         className="w-full h-full object-cover"
       />
-      {/* Overlay oscuro para mejor legibilidad */}
       <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px]"></div>
     </div>
   );

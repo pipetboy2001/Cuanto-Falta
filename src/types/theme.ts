@@ -13,7 +13,7 @@ export interface Theme {
   numberColor?: string;
 }
 
-export type ThemeId = 'default' | 'christmas' | 'halloween' | 'chile';
+export type ThemeId = 'new year' | 'christmas' | 'halloween' | 'chile' | 'default';
 
 export interface Preset {
   label: string;

@@ -11,7 +11,6 @@ export function FlipUnit({ value, label, themeStyles }: FlipUnitProps) {
   const formattedValue = String(value).padStart(2, '0');
   const numberColor = themeStyles.numberColor || themeStyles.text;
   
-  // Ajustar ancho según cantidad de dígitos
   const digits = formattedValue.length;
   const widthClass = digits >= 3 
     ? "w-20 sm:w-28 md:w-36" 
@@ -25,11 +24,9 @@ export function FlipUnit({ value, label, themeStyles }: FlipUnitProps) {
         border-b-[6px] transition-colors duration-500 ease-in-out
         ${themeStyles.cardBg} ${themeStyles.cardBorder}
       `}>
-        
-        {/* Brillo superior "plástico" */}
+     
         <div className="absolute top-0 w-full h-1/2 bg-white/10 pointer-events-none z-20 border-b border-black/10"></div>
         
-        {/* Número Animado */}
         <AnimatePresence mode='popLayout'>
           <motion.span
             key={formattedValue}
@@ -44,10 +41,8 @@ export function FlipUnit({ value, label, themeStyles }: FlipUnitProps) {
           </motion.span>
         </AnimatePresence>
 
-        {/* Línea divisoria mecánica central */}
         <div className="absolute w-full h-px bg-black/20 top-1/2 z-30 shadow-sm transform -translate-y-1/2"></div>
         
-        {/* Muescas laterales estilo aeropuerto (decorativo) */}
         <div className="absolute top-1/2 -left-1 w-2 h-4 bg-black/20 rounded-r-full transform -translate-y-1/2 z-30"></div>
         <div className="absolute top-1/2 -right-1 w-2 h-4 bg-black/20 rounded-l-full transform -translate-y-1/2 z-30"></div>
       </div>

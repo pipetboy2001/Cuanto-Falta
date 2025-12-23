@@ -35,31 +35,29 @@ export function ControlPanel({
       case 'christmas': return "🎄";
       case 'halloween': return "🎃";
       case 'chile': return "🇨🇱";
-      case 'default': return "🎉";
+      case 'new year': return "🎉";
       default: return "📅";
     }
   };
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 p-6 flex justify-center z-50 pointer-events-none">
+    <div className="fixed bottom-0 left-0 right-0 px-2 pb-2 flex justify-center z-50 pointer-events-none">
       <div className="
         pointer-events-auto
-        bg-black/30 backdrop-blur-xl border border-white/10 
-        p-4 rounded-2xl shadow-2xl 
-        flex flex-col md:flex-row items-center gap-4 
-        max-w-[95vw] md:max-w-fit transition-all duration-300
+        bg-black/60 backdrop-blur-xl border border-white/10 
+        p-2 rounded-xl shadow-xl 
+        flex flex-col md:flex-row items-center gap-2 
+        w-full max-w-md md:max-w-fit transition-all duration-300
       ">
         
         {/* ButtonGroup de Eventos */}
-        <ButtonGroup className="w-full md:w-auto">
+        <ButtonGroup className="w-full md:w-auto flex flex-col md:flex-row gap-2 md:gap-0">
           {presets.map((preset) => (
             <Button
               key={preset.label}
               onClick={() => onPresetSelect(preset)}
               variant={targetDate.toDateString() === new Date(preset.date + "T00:00:00").toDateString() ? "default" : "ghost"}
-              className={`
-                whitespace-nowrap transition-all duration-300
-                flex items-center gap-2
+              className={`w-full md:w-auto whitespace-nowrap transition-all duration-300 flex items-center gap-2 px-4 py-2 text-base md:text-sm rounded-lg
                 ${targetDate.toDateString() === new Date(preset.date + "T00:00:00").toDateString()
                   ? "bg-white text-black hover:bg-white/90" 
                   : "text-white/70 hover:bg-white/10 hover:text-white"}
@@ -76,12 +74,7 @@ export function ControlPanel({
           <PopoverTrigger asChild>
             <Button 
               variant="ghost"
-              className="
-                w-full md:w-auto
-                bg-white/10 hover:bg-white/20 border border-white/10
-                text-white/90
-                flex items-center justify-center gap-2
-              "
+              className="w-full md:w-auto bg-white/10 hover:bg-white/20 border border-white/10 text-white/90 flex items-center justify-center gap-2 px-4 py-2 text-base md:text-sm rounded-lg"
             >
               <CalendarIcon className="h-4 w-4" />
               <span>{formatDateDisplay(targetDate)}</span>
