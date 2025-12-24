@@ -1,11 +1,16 @@
 import type { Theme, ThemeId, Preset } from '@/types/theme';
 import { ClockIcon, PartyPopperIcon, SparklesIcon } from 'lucide-react';
+import NavidadImg from '@/assets/Navidad.png';
+import HalloweenImg from '@/assets/Halloween.png';
+import NewYearImg from '@/assets/NewYear.png';
+import DefaultBgImg from '@/assets/DefaultBg.png';
+import ChileImg from '@/assets/Chile.jpg';
 
 export const THEMES: Record<ThemeId, Theme> = {
   "new year": {
     id: "new year",
     label: "Año Nuevo",
-    bgImage: "https://tse2.mm.bing.net/th/id/OIP.lJVChsRRPRSSJEPsBFfgNAHaEo?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    bgImage: NewYearImg,
     text: "text-white",
     cardBg: "bg-black/60 backdrop-blur-sm",
     cardBorder: "border-white/30",
@@ -16,7 +21,7 @@ export const THEMES: Record<ThemeId, Theme> = {
   default: {
     id: "default",
     label: "Cuenta regresiva",
-    bgImage: "https://tse3.mm.bing.net/th/id/OIP.W4WymgUvI_nf0tXzqSrcFQHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    bgImage: DefaultBgImg,
     text: "text-white",
     cardBg: "bg-gray-800/70 backdrop-blur-sm",
     cardBorder: "border-white/30",
@@ -27,7 +32,7 @@ export const THEMES: Record<ThemeId, Theme> = {
   christmas: {
     id: "christmas",
     label: "Navidad",
-    bgImage: "https://www.gratistodo.com/wp-content/uploads/2016/11/navidad-fondos-11.jpg",
+    bgImage: NavidadImg,
     text: "text-white",
     cardBg: "bg-red-900/70 backdrop-blur-sm",
     cardBorder: "border-yellow-500",
@@ -38,7 +43,7 @@ export const THEMES: Record<ThemeId, Theme> = {
   halloween: {
     id: "halloween",
     label: "Halloween",
-    bgImage: "https://tse2.mm.bing.net/th/id/OIP.XqyvepiZsnhzE-UcSGQF-wHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    bgImage: HalloweenImg,
     text: "text-orange-50",
     cardBg: "bg-black/70 backdrop-blur-sm",
     cardBorder: "border-orange-500",
@@ -49,7 +54,7 @@ export const THEMES: Record<ThemeId, Theme> = {
   chile: {
     id: "chile",
     label: "Fiestas Patrias",
-    bgImage: "https://tse2.mm.bing.net/th/id/OIP.7YTy8-ru_8S23crEj788twHaEK?cb=ucfimg2&ucfimg=1&w=1742&h=980&rs=1&pid=ImgDetMain&o=7&rm=3",
+    bgImage: ChileImg,
     text: "text-white",
     cardBg: "bg-blue-900/70 backdrop-blur-sm",
     cardBorder: "border-red-600",
