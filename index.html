@@ -1,13 +1,42 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>how-longer</title>
+    <title>¿Cuánto Falta?</title>
+    <!-- Descripción para SEO -->
+    <meta name="description" content="Cuenta regresiva visual y personalizable para tus eventos importantes. Descubre cuánto falta para tu fecha especial." />
+    <meta name="keywords" content="cuenta regresiva, countdown, eventos, fechas, recordatorio, cuánto falta, temporizador" />
+    <meta name="author" content="how-longer" />
+    <!-- Tema para navegadores móviles -->
+    <meta name="theme-color" content="#18181b" />
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="¿Cuánto Falta?" />
+    <meta property="og:description" content="Cuenta regresiva visual y personalizable para tus eventos importantes." />
+    <meta property="og:image" content="/clock.svg" />
+    <meta property="og:url" content="https://how-longer.vercel.app/" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="¿Cuánto Falta?" />
+    <meta name="twitter:description" content="Cuenta regresiva visual y personalizable para tus eventos importantes." />
+    <meta name="twitter:image" content="/clock.svg" />
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/clock.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+    <!-- Accesibilidad: idioma y título -->
+    <!-- ...otros metadatos... -->
   </head>
-  <body>
-    <div id="root"></div>
+  <body style="font-family: 'Inter', system-ui, sans-serif; background: #18181b; color: #fafafa;">
+    <div id="root" aria-live="polite"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
